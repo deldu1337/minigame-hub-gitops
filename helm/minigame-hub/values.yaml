@@ -1,0 +1,19 @@
+replicaCount: 2
+
+image:
+  repository: deldu1337/minigame-hub
+  tag: "2b6d95acd757"
+  pullPolicy: IfNotPresent
+
+service:
+  type: NodePort
+  port: 80
+  nodePort: 30080
+
+resources:
+  requests:
+    cpu: 50m
+    memory: 64Mi
+  limits:
+    cpu: 300m
+    memory: 256Mi
