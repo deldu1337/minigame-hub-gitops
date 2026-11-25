@@ -19,5 +19,8 @@ spec:
     namespace: minigame-hub
 
   syncPolicy:
+    automated:
+      prune: false
+      selfHeal: true
     syncOptions:
       - CreateNamespace=true
