@@ -2,7 +2,7 @@ replicaCount: 2
 
 image:
   repository: deldu1337/minigame-hub
-  tag: "34379ef41096"
+  tag: "fc30889cd4d0"
   pullPolicy: IfNotPresent
 
 service:
